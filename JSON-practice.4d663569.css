@@ -1,0 +1,49 @@
+body {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Bricolage Grotesque, sans-serif;
+  display: flex;
+}
+
+.title {
+  margin-bottom: 5px;
+  font-size: 36px;
+}
+
+p {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+input {
+  border: 1px solid #ffb71c;
+  border-radius: 10px;
+  outline: none;
+  width: 250px;
+  margin: 8px;
+  padding: 10px 15px;
+  font-size: 17px;
+  transition: all .3s;
+}
+
+input:focus {
+  transform: scale(1.05);
+}
+
+button {
+  cursor: pointer;
+  background-color: #f9c576;
+  border: none;
+  border-radius: 7px;
+  margin-top: 15px;
+  padding: 12px 25px;
+  font-size: 17px;
+  transition: all .3s;
+  box-shadow: 0 4px 10px #0003;
+}
+
+button.saveUser:hover {
+  box-shadow: 0 0 12px #0006;
+}
+/*# sourceMappingURL=JSON-practice.4d663569.css.map */
